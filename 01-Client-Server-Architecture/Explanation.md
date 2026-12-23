@@ -7,8 +7,8 @@ Client–Server Architecture is a network model in which a client requests infor
 It is commonly used in websites, web applications and online services.
 
 ## 2. Architecture Diagram
+<img width="1536" height="1024" alt="Client–Server Architecture Infographic" src="https://github.com/user-attachments/assets/3d836c4f-4c12-447b-81d2-89e5b484102d" />
 
-<img width="1536" height="1024" alt="Client–Server Architecture Infographic" src="D:\My Repo\Client–Server Architecture Infographic.png" />
 
 
 ## 3. Components of Client–Server Architecture
