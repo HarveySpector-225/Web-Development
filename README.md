@@ -1,1 +1,1 @@
-Web development is an interesting field because it allows us to transform our ideas into reality. As beginners, we may make mistakes while coding, but every error teaches us something new. Consistency and practical learning are the keys to improving our skills.
+**Web development is an interesting field because it allows us to transform our ideas into reality. As beginners, we may make mistakes while coding, but every error teaches us something new. Consistency and practical learning are the keys to improving our skills.**
