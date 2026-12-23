@@ -8,7 +8,8 @@ It is commonly used in websites, web applications and online services.
 
 ## 2. Architecture Diagram
 
-<img width="1536" height="1024" alt="Client–Server Architecture Infographic" src="D:\My Repo\Client–Server Architecture Infographic.png" />
+<img width="1536" height="1024" alt="Client–Server Architecture Infographic" src="https://github.com/user-attachments/assets/65712f2b-3f29-4a22-905b-225ad52c67db" />
+
 
 
 ## 3. Components of Client–Server Architecture
